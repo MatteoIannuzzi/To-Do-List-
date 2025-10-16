@@ -1,0 +1,125 @@
+
+html {
+  padding: 0;
+  margin: 0;
+  height: 100%;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  justify-content: center;
+  padding-top: 5rem;
+}
+
+.container {
+  width: 20rem;
+  border: 0.0625rem solid #ffffff80;
+  box-shadow: 0.5rem 0.5rem 0.5rem 0.5rem #0000000d;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  background: #fff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.container:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.cont-input {
+  display: grid;
+  grid-template-columns: 8fr 3fr;
+  padding: 0.3rem;
+}
+
+div input {
+  height: 2rem;
+  width: 90%;
+  background-color: #ffffff;
+  border-radius: 0.75rem;
+  border: 0.0625rem solid #ffffff30;
+}
+
+.invia {
+  width: 4rem;
+  height: 2rem;
+  background-color: #2a38fa;
+  border-radius: 0.75rem;
+  border: 0.0625rem solid #ffffff80;
+  color: #ffffff;
+}
+
+ul {
+  padding: 0;
+  margin-top: 1rem;
+}
+
+li {
+  display: grid;
+  grid-template-columns: 11fr 1fr;
+  padding: 0.3rem;
+  font-weight: bold;
+}
+
+span::first-letter {
+  text-transform: uppercase;
+}
+
+ul li {
+  cursor: pointer;
+  list-style: none;
+  padding: 0.4rem 0.6rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+ul li:hover {
+  background-color: #f9f9f9;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+div p {
+  color: #ff3b3b;
+  background: #ffe6e6;
+  border-radius: 0.5rem;
+  padding: 0.3rem;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.cont-reset {
+  display: flex;
+  justify-content: center;
+}
+
+.elimina {
+  width: 4rem;
+  height: 2rem;
+  border-radius: 0.75rem;
+  border: 0.0625rem solid #ffffff80;
+}
+
+.reset {
+  width: 4rem;
+  height: 2rem;
+  background-color: #faa02a;
+  border-radius: 0.75rem;
+  border: 0.0625rem solid #ffffff80;
+}
+
+.invia:hover {
+  background-color: #1f2edb;
+  cursor: pointer;
+}
+
+.reset:hover {
+  background-color: #f58b00;
+  cursor: pointer;
+}
+
+.elimina:hover {
+  background-color: #ff4d4d;
+  color: white;
+  cursor: pointer;
+}
