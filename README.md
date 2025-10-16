@@ -1,16 +1,64 @@
-# React + Vite
+# To-Do List React 📝
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![screenshot](screenshot.png)
 
-Currently, two official plugins are available:
+A **modern To-Do List application** built with **React + Vite**, combining advanced state management and elegant design.  
+The core of the app is the use of **`useReducer`**, perfect for managing complex state like a list of tasks, with add, complete, delete, and reset operations.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🌟 Key Features
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Advanced state management with `useReducer`**: all actions for the list are centralized in a single reducer, making the code clear and scalable.
+- **Add new tasks** with input validation (empty tasks are not allowed).
+- **Complete tasks** by clicking the text (completed tasks are struck-through).
+- **Delete tasks** with a dedicated ❌ button.
+- **Reset the entire list** with a single click.
+- **Data persistence** using `localStorage`.
+- **Modern interactive design** with hover effects and intuitive colors.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🎨 Modern Design
+
+- **Centered and clean layout** with rounded containers and subtle shadows.
+- **Vibrant and intuitive colors**:
+  - Blue for the "Submit" button
+  - Orange for the "Reset" button
+  - Red for the "Delete" button and error messages
+- **Hover effects** on buttons and containers for visual feedback.
+- **Completed tasks**: struck-through text and gray color.
+- **Rounded inputs and buttons** with smooth transitions.
+- **Responsive and readable**, suitable for both desktop and mobile.
+
+---
+
+## 💻 Technologies Used
+
+- [React](https://reactjs.org/)
+- [Vite](https://vitejs.dev/)
+- **useReducer** and useEffect from React
+- HTML & CSS for layout and modern design
+
+---
+
+## ⚡ Installation and Running the App
+
+1. Clone the repository:
+
+git clone https://github.com/your-username/repo-name.git
+cd repo-name
+
+2. Install dependencies:
+
+npm install
+
+3. Start the app in development mode:
+
+npm run dev
+
+4. Open the browser at:
+
+http://localhost:5173
+
+(Vite uses port 5173 by default; if occupied, it will suggest an alternative port.)
