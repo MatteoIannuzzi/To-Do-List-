@@ -1,6 +1,6 @@
 # To-Do List React 📝
 
-![screenshot](screenshot.png)
+![Screenshot](Screenshot.png)
 
 A **modern To-Do List application** built with **React + Vite**, combining advanced state management and elegant design.  
 The core of the app is the use of **`useReducer`**, perfect for managing complex state like a list of tasks, with add, complete, delete, and reset operations.
